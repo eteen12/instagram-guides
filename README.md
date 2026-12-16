@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/eteen12.png" width="120" alt="Ethan Breitkreutz" />
+  <img src="assets/profile.png" width="140" alt="Ethan Breitkreutz" />
 </p>
 
 <h1 align="center">Instagram guides</h1>
