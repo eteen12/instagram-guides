@@ -1,0 +1,33 @@
+<p align="center">
+  <img src="https://github.com/eteen12.png" width="120" alt="Ethan Breitkreutz" />
+</p>
+
+<h1 align="center">Instagram guides</h1>
+
+<p align="center">
+  The setup guides from my reels. Follow <a href="https://www.instagram.com/ebreitk.dev/">@ebreitk.dev</a> for more.
+</p>
+
+---
+
+## Came from a reel?
+
+Find the reel below and open its guide.
+
+| Guide | From the reel | What you get |
+| --- | --- | --- |
+| [**VPS maxxing**](vps-tutorial-2026-12-16/) | *My laptop was stuck at 100%* | Move your agents, Docker and builds onto a server you reach from your laptop and phone |
+
+## How to use these
+
+Every guide is written to hand to your AI agent, not to follow by hand.
+
+1. Open the guide and do the short **"Your part"** section (the bits that need your accounts).
+2. Copy the **prompt** into Claude Code (or your agent of choice).
+3. Let it do the setup. It stops and asks when it needs you to log in or approve something.
+
+## About me
+
+I'm Ethan, 19, the first engineer at North Group. I build with agents all day and post what works on Instagram as [@ebreitk.dev](https://www.instagram.com/ebreitk.dev/).
+
+Something broken or unclear in a guide? [Open an issue](https://github.com/eteen12/instagram-guides/issues).
