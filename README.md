@@ -17,6 +17,7 @@ Find the reel below and open its guide.
 | Guide | From the reel | What you get |
 | --- | --- | --- |
 | [**VPS maxxing**](vps-tutorial-2026-12-16/) | *My laptop was stuck at 100%* | Move your agents, Docker and builds onto a server you reach from your laptop and phone |
+| [**The delusional prompt**](delusional-prompt-2026-12-17/) | *Let's make our AI delusional* | The exact prompt that got 112x, plus a `prove-the-floor` skill for Claude Code |
 
 ## How to use these
 
