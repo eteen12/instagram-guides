@@ -18,6 +18,7 @@ Find the reel below and open its guide.
 | --- | --- | --- |
 | [**VPS maxxing**](vps-tutorial-2026-12-16/) | *My laptop was stuck at 100%* | Move your agents, Docker and builds onto a server you reach from your laptop and phone |
 | [**The delusional prompt**](delusional-prompt-2026-12-17/) | *Let's make our AI delusional* | The exact prompt that got 112x, plus a `prove-the-floor` skill for Claude Code |
+| [**Doom scroll**](doom-scroll-2026-12-18/) | *I gave Claude a doom scrolling addiction* | A `doom-scroll` skill that watches reels frame by frame and finds what the viral ones share |
 
 ## How to use these
 
