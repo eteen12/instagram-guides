@@ -16,6 +16,7 @@ Find the reel below and open its guide.
 
 | Guide | From the reel | What you get |
 | --- | --- | --- |
+| [**T3 Code setup**](t3-setup-2026-12-19/) | *AI engineers don't write code* | Astra plans, Opus builds, Fable reviews: the four skills and the two PR reviewer prompts |
 | [**VPS maxxing**](vps-tutorial-2026-12-16/) | *My laptop was stuck at 100%* | Move your agents, Docker and builds onto a server you reach from your laptop and phone |
 | [**The delusional prompt**](delusional-prompt-2026-12-17/) | *Let's make our AI delusional* | The exact prompt that got 112x, plus a `prove-the-floor` skill for Claude Code |
 | [**FUNCTIONS.md**](functions-md-2026-12-19/) | *This Claude skill helps me ship to enterprise clients* | The `function-registry` skill that stops agents writing the same code twice |
