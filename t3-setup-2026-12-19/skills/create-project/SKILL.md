@@ -13,7 +13,7 @@ Every tree has four named levels below the root. Below Task, a Task may hold Tas
 
 | Level | Issue type | Internal name | What it is |
 |---|---|---|---|
-| Product | Product | product epic | One standalone system the client uses. Owns a two-letter tag. |
+| Product | Product | product epic | One standalone system people use. Owns a two-letter tag. |
 | Feature | Feature | feature epic | One capability inside a product. |
 | Component | Component | component epic | One part of a feature that groups leaf issues, or a context-only hold. |
 | Task | Task | leaf issue | Exactly one executable outcome, one PR. A Task with Task children is a parent, not executable; its childless Tasks are the leaves. |
@@ -34,25 +34,25 @@ Rules:
 - Position inside a parent is the sub-issue order. Never number titles.
 - New product tags are listed on the root issue before use.
 
-Examples, all under the quoting product whose tag is `QP`:
+Examples, all under the recipe product whose tag is `RB`:
 
 | Title | Type |
 |---|---|
-| `QP · Agent quoting platform` | Product |
-| `QP · Agent setup and historical search` | Feature |
-| `QP · Saved chats and pricing settings` | Component |
-| `QP · Main quoting prompt` (label `hold`) | Component |
-| `QP · Store company pricing defaults` | Task |
-| `QP · Ask whether a rate change is for this chat or all jobs` | Task |
+| `RB · Recipe box app` | Product |
+| `RB · Saving and searching recipes` | Feature |
+| `RB · Saved recipes and serving sizes` | Component |
+| `RB · Recipe import from websites` (label `hold`) | Component |
+| `RB · Store a default serving size` | Task |
+| `RB · Ask whether a serving change is for this recipe or all recipes` | Task |
 
-Wrong: `H02 · Agent setup`, `Epic: Saved chats`, `QP.F2.C3.L1 · Store defaults`, `[Task] Store company pricing defaults`, `Saved chats › Store defaults`.
+Wrong: `H02 · Saving recipes`, `Epic: Saved recipes`, `RB.F2.C3.L1 · Store defaults`, `[Task] Store a default serving size`, `Saved recipes › Store defaults`.
 
 ## One leaf, one tiny piece of functionality
 
 The goal of the tree is a leaf for every individual piece of functionality. A leaf (a childless Task) is the smallest piece of behaviour that can be built, tested and merged on its own: one rule, one field, one validation, one screen state, one endpoint, one error case, one bug fix, or one decision artifact that unblocks implementation. Default to splitting. When unsure whether something is one leaf or two, it is two.
 
 - State the outcome in one short sentence that names one specific behaviour. If it needs "and", "or", "plus", "with", a comma list, or "handle/support/manage X" (which hides several behaviours), split it.
-- Name test: the title names one specific thing a user or system can observe, such as `Reject quotes with a negative margin` or `Show the empty state when no jobs exist`. A title like `Quote validation`, `Pricing settings` or `Build the jobs page` is a component, not a leaf.
+- Name test: the title names one specific thing a user or system can observe, such as `Reject a recipe with no ingredients` or `Show the empty state when no recipes exist`. A title like `Recipe validation`, `Serving settings` or `Build the recipes page` is a component, not a leaf.
 - Independence test: if one part could be built, reviewed, merged, reverted or handed off without the other, they are separate leaves.
 - Smallest-slice test: if a smaller piece of the outcome would still be useful or testable on its own, that smaller piece is the leaf and the rest becomes sibling leaves.
 - Each distinct rule, branch, edge case with its own behaviour, or variant (create vs edit vs delete, success vs each failure) is its own leaf unless it cannot be shipped or tested without the other.

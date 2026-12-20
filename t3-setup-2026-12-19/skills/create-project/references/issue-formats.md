@@ -11,7 +11,7 @@ Before using a leaf format, state the leaf's outcome in one short sentence. It m
 Split the leaf when:
 
 - The sentence joins separate actions with "and", "or", "plus", "with" or a comma list, or uses a broad verb like "handle", "support" or "manage".
-- The title names an area (`Quote validation`) instead of one observable behaviour (`Reject quotes with a negative margin`).
+- The title names an area (`Recipe validation`) instead of one observable behaviour (`Reject a recipe with no ingredients`).
 - Either part could be merged, reverted, validated or handed off independently.
 - A smaller piece of it would still be useful or testable on its own.
 - It covers several variants or failure cases that each have their own behaviour.
@@ -31,8 +31,8 @@ Parents are not executable bundles. Each parent has one shared outcome and coord
 ## Product tags
 | Tag | Product issue | Product |
 |---|---|---|
-| QP | #481 | Agent quoting platform |
-| LR | #480 | Lead Review platform |
+| RB | #12 | Recipe box app |
+| MP | #11 | Meal planner |
 
 ## Completion criteria
 - [Observable program-level result]
@@ -45,8 +45,8 @@ Parents are not executable bundles. Each parent has one shared outcome and coord
 - Do not: [explicit user prohibition]
 
 ## Products in execution order
-1. #481 — [One or two sentences]
-2. #480 — [One or two sentences]
+1. #12 — [One or two sentences]
+2. #11 — [One or two sentences]
 
 ## Execution rule
 Walk one leaf at a time. Start here, descend into each product, feature and component in listed order, and take the first leaf that is not done. If that leaf is blocked by another leaf in this tree, go implement the blocker first, then return and continue. If a blocker needs a human, its owner is named on the leaf. After a leaf completes, scan from the root again. Explicit blockers override list position.
@@ -167,13 +167,13 @@ Parent: #123
 Before live creation, show the user a compact tree with titles, types and holds. Bracketed types are for the draft only and never go in live titles.
 
 ```text
-Example V1 platform (root)
-└── QP · Agent quoting platform                     [Product]
-    └── QP · Agent setup and historical search      [Feature]
-        ├── QP · Main quoting prompt                [Component, hold]
-        └── QP · Saved chats and pricing settings   [Component]
-            ├── QP · Store company pricing defaults [Task]
-            └── QP · Persist chat overrides         [Task, blocked by: store defaults]
+Example cooking apps (root)
+└── RB · Recipe box app                            [Product]
+    └── RB · Saving and searching recipes           [Feature]
+        ├── RB · Recipe import from websites        [Component, hold]
+        └── RB · Saved recipes and serving sizes    [Component]
+            ├── RB · Store a default serving size   [Task]
+            └── RB · Keep per-recipe serving changes [Task, blocked by: default serving size]
 ```
 
 Then list:
