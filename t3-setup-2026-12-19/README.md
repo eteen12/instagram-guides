@@ -72,7 +72,34 @@ To block merging until both pass, go to **Settings → Rules → Rulesets**, mak
 
 The reviews use your Claude plan's limits. If your plan doesn't have Fable, change `claude-fable-5-2` in the file to a model you do have.
 
-## 5. Run it
+## 5. Connect Mobbin
+
+[Mobbin](https://mobbin.com) is a library of 600,000+ screens from real apps. Connect it and your agents can look at real designs before they build your UI, instead of making it up. It needs a paid Mobbin plan.
+
+**Claude Code:**
+
+```bash
+claude plugin marketplace add mobbin/skills
+claude plugin install mobbin@mobbin
+```
+
+Start a new session, type `/mcp`, pick **plugin:mobbin:mobbin**, choose **Authenticate** and sign in to Mobbin.
+
+**Codex:**
+
+```bash
+codex plugin marketplace add mobbin/skills
+codex plugin add mobbin@mobbin
+codex mcp login mobbin
+```
+
+Then when you ask for a screen, say:
+
+> Search Mobbin for [onboarding screens from banking apps]. Show me the best three, then build ours from the one I pick.
+
+Using something else? [Mobbin's setup docs](https://docs.mobbin.com/mcp/introduction) cover Cursor and more.
+
+## 6. Run it
 
 **Plan it.** Start a thread in T3 Code on your project, pick Astra 6.3, and type:
 
