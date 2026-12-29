@@ -16,6 +16,7 @@ Find the reel below and open its guide.
 
 | Guide | From the reel | What you get |
 | --- | --- | --- |
+| [**The deadline prompt**](deadline-prompt-2026-12-28/) | *Make your agents twice as fast* | One sentence to give your agent a time limit |
 | [**Plan like a Shopify engineer**](create-project-2026-12-20/) | *Your agents keep stopping because you're too vague* | The `create-project` skill that splits any idea into tiny GitHub issues your agents can run without asking you |
 | [**T3 Code setup**](t3-setup-2026-12-19/) | *AI engineers don't write code* | Astra plans, Opus builds, Fable reviews: the four skills and the two PR reviewer prompts |
 | [**VPS maxxing**](vps-tutorial-2026-12-16/) | *My laptop was stuck at 100%* | Move your agents, Docker and builds onto a server you reach from your laptop and phone |
