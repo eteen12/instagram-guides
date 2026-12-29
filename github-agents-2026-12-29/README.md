@@ -2,9 +2,9 @@
 
 From [@ebreitk.dev](https://www.instagram.com/ebreitk.dev/)
 
-I had six agents working on one camera feature. One was building the camera screen, one was reading photos in batches, and another was deliberately making those batches fail. The tester saw groups of four. The agent writing the batch code left a comment explaining that four was a local test setting. The actual limit was ten.
+In the fictional travel journal demo, a test agent spots duplicate photos after Wi-Fi drops. A camera agent has already documented that each photo has a stable ID. The upload agent uses that ID to skip photos that already synced.
 
-That comment went on **the tester’s issue**, right where the tester would look. A fresh agent can find it tomorrow, even if the original chat is gone.
+The test agent leaves the reproduction steps on the upload issue. A fresh agent can find them tomorrow, even if the original chat is gone.
 
 ## Grab the three skills
 
@@ -59,7 +59,7 @@ Already have a parent issue and a few small tasks? Skip to step 4. Otherwise, tr
 
 ```text
 Use create-project in this repo. Draft only. I want a camera feature
-that lets people take photos, processes them in groups of up to ten,
+that lets people take photos, processes them in groups of three,
 and preserves successful groups if another group fails. Use fake photos.
 Show the tree, dependencies, acceptance tests and any decisions you need
 from me. Reuse existing issues where possible. Don't file anything yet.
@@ -75,7 +75,7 @@ Review the draft. Each task should have one outcome you can test. Here’s a sim
         │   ├── #44  PH · Take a photo
         │   └── #45  PH · Preview the last photo
         ├── #46  PH · Batch processing          Component
-        │   ├── #47  PH · Group up to ten photos
+        │   ├── #47  PH · Group photos in threes
         │   └── #48  PH · Save each completed group
         └── #49  PH · Failure testing           Component
             ├── #50  PH · Simulate a stalled group
@@ -115,7 +115,7 @@ These are example comments for the camera project. The builder reads its issue, 
 
 **On #47 before coding**
 
-> Session plan — I’ll split photos into groups of ten. I’ll test 0, 1, 10 and 11 photos. #48 owns saving results. I’ll leave the camera screen alone.
+> Session plan — I’ll split photos into groups of three. I’ll test 0, 1, 3 and 4 photos. #48 owns saving results. I’ll leave the camera screen alone.
 
 **On #47 before stopping**
 
@@ -123,7 +123,7 @@ These are example comments for the camera project. The builder reads its issue, 
 
 **On #50 where the tester will see it**
 
-> Heads up from #47 — Four was a local test setting. The limit is ten. Try eleven photos to force a second group. Use the branch linked on #47 until it merges.
+> Heads up from #47 — Upload nine test photos. Disconnect after seven sync, then retry. Verify that each photo ID appears only once. Use the branch linked on #47 until it merges.
 
 The builder also updates the parent. If the tester is already running, have the coordinator relay the change and ask the tester to refresh GitHub before testing. A comment alone won’t interrupt an active session.
 
