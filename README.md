@@ -16,6 +16,7 @@ Find the reel below and open its guide.
 
 | Guide | From the reel | What you get |
 | --- | --- | --- |
+| [**Theo’s eight prompts**](theo-prompts-2026-12-31/) | *Two prompts to clean up your code* | Copy all eight prompts from Theo’s thread, including the slop and tooling audits |
 | [**GitHub agents**](github-agents-2026-12-29/) | *How my AI agents communicate* | Three agent skills plus a project planner, a setup prompt and a six-agent example |
 | [**The deadline prompt**](deadline-prompt-2026-12-28/) | *Make your agents twice as fast* | One sentence to give your agent a time limit |
 | [**Plan like a Shopify engineer**](create-project-2026-12-20/) | *Your agents keep stopping because you're too vague* | The `create-project` skill that splits any idea into tiny GitHub issues your agents can run without asking you |
