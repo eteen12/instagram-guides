@@ -1,0 +1,26 @@
+# Local device identities, backups and personalized builds
+*.keys
+*_keyfile
+*_devices.json
+*.json
+*.pem
+*.[uU][fF]2
+*.hex
+*.bin
+*.elf
+*.zip
+*.log
+.env*
+output/
+tag*/
+backup*/
+build*/
+.venv/
+__pycache__/
+generate_keys.py
+zephyr/
+cmsis/
+hal_nordic/
+tinycrypt/
+*.tar.gz
+!modules/openhaystack/zephyr/

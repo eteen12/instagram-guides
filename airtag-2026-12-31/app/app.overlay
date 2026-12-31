@@ -1,0 +1,2 @@
+&adc { status = "okay"; };
+&uart0 { status = "disabled"; };
