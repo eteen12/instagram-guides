@@ -19,3 +19,7 @@ Open the [skill instructions](video-style/SKILL.md) and attach the file to your 
 Save the [skill file](video-style/SKILL.md) inside a folder called `video-style` in your agent’s skills directory. Keep the file name unchanged. Start a new conversation and ask the agent to use the video style skill on your next set of takes.
 
 The skill contains the editing instructions. It uses the video, transcription and drawing tools available to your agent. It includes no footage, fonts or software.
+
+## Keep a private copy
+
+After a reel is scheduled or posted, give your agent the confirmed caption and the private folder where you keep your videos. Ask it to [archive the reel](video-style/SKILL.md#archive-a-posted-or-scheduled-reel). The archive keeps the uploaded edit and all takes together so you can recut the reel later. Keep that folder outside any public repository.

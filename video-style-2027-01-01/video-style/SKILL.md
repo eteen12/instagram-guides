@@ -84,3 +84,15 @@ Use original demonstration assets and fictional examples. Check speech, reflecti
 Aim for an integrated loudness of minus 14 loudness units relative to full scale. Export stereo sound at 48,000 samples per second. For a compact copy, aim for less than 20 megabytes and check that small text remains legible.
 
 Save the video, a full-resolution cover image and the final spoken transcript together under the same descriptive title. Report the saved files, alternate titles and any uncertain words. Keep publishing and account actions separate from the edit.
+
+## Archive a posted or scheduled reel
+
+Keep the exact export, cover, full post caption and an ordered list of every supplied take, including unused takes. Keep the clean cut if available. Archive only after the user or platform confirms a successful upload or schedule, including trial reels. Editing or archiving never grants permission to publish.
+
+Under the user's private video library, create a `past videos` folder. Give each reel its own folder using the first nonempty line of the caption. Replace path separators, shorten long names and use the title if the caption is empty. Append the title or a unique suffix if a different reel has the same caption.
+
+- Copy the uploaded edit as `final.mp4` or retain its original extension. Save the full caption in `caption.txt`.
+- Copy every source take into `clips/` in recording order. Follow file links so the copies survive cleanup. Keep the cover and clean cut alongside the final when available.
+- Verify checksums and clip count. Report the folder and any missing material. Leave originals intact. Reuse the same archive when a scheduled post goes live. Preserve different cuts separately.
+
+Keep media, captions, account identifiers, local paths and archive records out of public repositories. Review speech, screens, comments, filenames and metadata for private information. Use fictional data and original demo assets in shared examples.
