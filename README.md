@@ -16,6 +16,7 @@ Find the reel below and open its guide.
 
 | Guide | From the reel | What you get |
 | --- | --- | --- |
+| [**Video style**](video-style-2027-01-01/) | *Editing a talking-head reel* | A reusable skill for cutting footage, timing captions and designing covers |
 | [**Reel Inbox**](reel-inbox-2027-01-02/) | *Send reels to your AI agent* | Pair Instagram with your AI agent and try your first reel |
 | [**DIY AirTag**](airtag-2026-12-31/) | *Build a $5 AirTag* | Parts list, nRF52840 firmware and a Macless Haystack setup guide |
 | [**Theo’s eight prompts**](theo-prompts-2026-12-31/) | *Two prompts to clean up your code* | Copy all eight prompts from Theo’s thread, including the slop and tooling audits |
